@@ -1,0 +1,43 @@
+{
+  "name": "tadbir",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tadbir — gestion d'entreprise : tâches, personnel, clients, fournisseurs, devis, commandes, livraisons, tournées.",
+  "scripts": {
+    "dev": "node server/index.ts",
+    "start": "node server/index.ts",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "seed": "node server/seed.ts",
+    "smoke": "node scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@tanstack/react-query": "^5.108.4",
+    "express": "^5.3.0",
+    "leaflet": "^1.9.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.18.7",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.0",
+    "@types/leaflet": "^1.9.20",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
