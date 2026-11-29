@@ -5,3 +5,8 @@ data/
 .env
 .env.*
 .DS_Store
+
+.vercel
+.env*
+
+.vercel/
